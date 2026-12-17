@@ -29,7 +29,7 @@ A role-based food delivery management platform built as an MCA capstone project.
 git clone https://github.com/saikumar939851/secure-web-based-food-delivery-management-system.git
 
 # Navigate to project folder
-cd secure-web-based-food-delivery-management-system/food_delivery_project
+cd secure-web-based-food-delivery-management-system
 
 # Install dependencies
 pip install -r requirements.txt
